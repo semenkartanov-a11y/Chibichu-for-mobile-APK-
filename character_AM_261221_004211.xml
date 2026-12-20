@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<scene title="character" width="1080" height="1920" exportWidth="1080" exportHeight="1920" bgcolor="#00000000" totalTime="5000" fps="60" modifiedTime="1797788535670" amver="774" ffver="107" am="com.alightcreative.motion/6.2.15" amplatform="ios" precompose="dynamicResolution" type="element" retime="freeze">
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/6F6E87C6BA0AD207E0FA88E407123FC6B7936EB4.png" filename="6F6E87C6BA0AD207E0FA88E407123FC6B7936EB4.png" title="Задние волосы" type="image/png" size="63491" sig="6F6E87C6BA0AD207E0FA88E407123FC6B7936EB4"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/9F223AC12DD43B10E0A176DBC91362590EB0007F.png" filename="9F223AC12DD43B10E0A176DBC91362590EB0007F.png" title="Задняя рука · Кожа" type="image/png" size="33304" sig="9F223AC12DD43B10E0A176DBC91362590EB0007F"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/DCAD923DC18A2532D185CF12A2A2C114510E82F2.png" filename="DCAD923DC18A2532D185CF12A2A2C114510E82F2.png" title="Задняя рука · Рукава" type="image/png" size="35939" sig="DCAD923DC18A2532D185CF12A2A2C114510E82F2"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/EDBB1AD507AD1C6F5CC55613B34A48EAAC0A93FF.png" filename="EDBB1AD507AD1C6F5CC55613B34A48EAAC0A93FF.png" title="Задняя кисть · Кожа" type="image/png" size="37411" sig="EDBB1AD507AD1C6F5CC55613B34A48EAAC0A93FF"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/17B4AC5A2F97352E81E57CFAE3C11B6BB174599D.png" filename="17B4AC5A2F97352E81E57CFAE3C11B6BB174599D.png" title="Задняя кисть · Перчатка" type="image/png" size="33321" sig="17B4AC5A2F97352E81E57CFAE3C11B6BB174599D"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/68A235B4857395F457289D9E1E6CA4FAFEF47CBA.png" filename="68A235B4857395F457289D9E1E6CA4FAFEF47CBA.png" title="Задняя кисть · Рукава" type="image/png" size="22440" sig="68A235B4857395F457289D9E1E6CA4FAFEF47CBA"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/2512EFECD6F3D70A4FCD67C34BE979E39D9B4757.png" filename="2512EFECD6F3D70A4FCD67C34BE979E39D9B4757.png" title="Задняя нога · Кожа" type="image/png" size="41380" sig="2512EFECD6F3D70A4FCD67C34BE979E39D9B4757"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/31E6D26ADCCE698FD61947BBB308C578BB0DD381.png" filename="31E6D26ADCCE698FD61947BBB308C578BB0DD381.png" title="Задняя нога · Штаны" type="image/png" size="29767" sig="31E6D26ADCCE698FD61947BBB308C578BB0DD381"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/61AE549A473451D9BF59B5C70A2D514E5D56A664.png" filename="61AE549A473451D9BF59B5C70A2D514E5D56A664.png" title="Задняя нога · Штаны 2" type="image/png" size="39709" sig="61AE549A473451D9BF59B5C70A2D514E5D56A664"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/681B0E05A6D7D267C94A2C9BE5376E4953DEF3B5.png" filename="681B0E05A6D7D267C94A2C9BE5376E4953DEF3B5.png" title="Задняя стопа · Кожа" type="image/png" size="39997" sig="681B0E05A6D7D267C94A2C9BE5376E4953DEF3B5"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/6D212715E529315766BDB9F3016D28DCAE7463E1.png" filename="6D212715E529315766BDB9F3016D28DCAE7463E1.png" title="Задняя стопа · Штаны" type="image/png" size="42756" sig="6D212715E529315766BDB9F3016D28DCAE7463E1"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/C0DC4F29E31B8CFD276FA504903DCEBD8D9E1B4C.png" filename="C0DC4F29E31B8CFD276FA504903DCEBD8D9E1B4C.png" title="Торс · Кожа" type="image/png" size="54924" sig="C0DC4F29E31B8CFD276FA504903DCEBD8D9E1B4C"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/50DD234F48C659F4877B7B3AF22EEC9040077EC7.png" filename="50DD234F48C659F4877B7B3AF22EEC9040077EC7.png" title="Торс · Штаны" type="image/png" size="25436" sig="50DD234F48C659F4877B7B3AF22EEC9040077EC7"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/09DF8A449CFB0A39D084AA6B66600B189E3E036A.png" filename="09DF8A449CFB0A39D084AA6B66600B189E3E036A.png" title="Торс · Рубашка" type="image/png" size="49146" sig="09DF8A449CFB0A39D084AA6B66600B189E3E036A"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/0A0937B5D5BBCB51A4B00C471006CFC03953251D.png" filename="0A0937B5D5BBCB51A4B00C471006CFC03953251D.png" title="Передняя нога · Кожа" type="image/png" size="36637" sig="0A0937B5D5BBCB51A4B00C471006CFC03953251D"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/976090E57E060D7AD066F005431012E43996FE17.png" filename="976090E57E060D7AD066F005431012E43996FE17.png" title="Передняя нога · Штаны" type="image/png" size="27279" sig="976090E57E060D7AD066F005431012E43996FE17"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/93BBAC66C16658414E02A1F66C9731490C172FBB.png" filename="93BBAC66C16658414E02A1F66C9731490C172FBB.png" title="Передняя нога · Штаны 2" type="image/png" size="35230" sig="93BBAC66C16658414E02A1F66C9731490C172FBB"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/1E07B5A26605838B60FAD001688E94F6A6C2B6C7.png" filename="1E07B5A26605838B60FAD001688E94F6A6C2B6C7.png" title="Передняя стопа · Кожа" type="image/png" size="37167" sig="1E07B5A26605838B60FAD001688E94F6A6C2B6C7"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/117DD8458A91B161A1120490159A429D362BD1F2.png" filename="117DD8458A91B161A1120490159A429D362BD1F2.png" title="Передняя стопа · Штаны" type="image/png" size="39152" sig="117DD8458A91B161A1120490159A429D362BD1F2"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/1F5187EC30D8FCC5D111A7769656A5E3B27C3118.png" filename="1F5187EC30D8FCC5D111A7769656A5E3B27C3118.png" title="Пояс · Рубашка" type="image/png" size="35901" sig="1F5187EC30D8FCC5D111A7769656A5E3B27C3118"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/7871E7B9D46B9E31AEB5D9E717023AD379EF0B5D.png" filename="7871E7B9D46B9E31AEB5D9E717023AD379EF0B5D.png" title="Передняя рука · Кожа" type="image/png" size="33039" sig="7871E7B9D46B9E31AEB5D9E717023AD379EF0B5D"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/29F3C2B99802CFA7DB96059A91B10213FC0868E4.png" filename="29F3C2B99802CFA7DB96059A91B10213FC0868E4.png" title="Передняя рука · Рукава" type="image/png" size="35719" sig="29F3C2B99802CFA7DB96059A91B10213FC0868E4"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/DB4A78AB045A453BFDA33D01AEC1FE5660885E3A.png" filename="DB4A78AB045A453BFDA33D01AEC1FE5660885E3A.png" title="Передняя кисть · Кожа" type="image/png" size="37162" sig="DB4A78AB045A453BFDA33D01AEC1FE5660885E3A"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/9475F44BA290891F5035ADAF308F99F96444833F.png" filename="9475F44BA290891F5035ADAF308F99F96444833F.png" title="Передняя кисть · Перчатка" type="image/png" size="33154" sig="9475F44BA290891F5035ADAF308F99F96444833F"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/A3E4FCAA50AC4C8C10CBF213C52BB96F58726DF3.png" filename="A3E4FCAA50AC4C8C10CBF213C52BB96F58726DF3.png" title="Передняя кисть · Рукава" type="image/png" size="22604" sig="A3E4FCAA50AC4C8C10CBF213C52BB96F58726DF3"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/79523A002E4C92CBD1CA8225406C57C330BBA4A3.png" filename="79523A002E4C92CBD1CA8225406C57C330BBA4A3.png" title="Кожа головы" type="image/png" size="76786" sig="79523A002E4C92CBD1CA8225406C57C330BBA4A3"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/D7A558110A77B8C6E5E42490A0EA1EF50976732A.png" filename="D7A558110A77B8C6E5E42490A0EA1EF50976732A.png" title="Рот" type="image/png" size="13217" sig="D7A558110A77B8C6E5E42490A0EA1EF50976732A"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/4D4001AA9515D902F0D73B9C1CC169206AE86FAD.png" filename="4D4001AA9515D902F0D73B9C1CC169206AE86FAD.png" title="Левый глаз — основа" type="image/png" size="17581" sig="4D4001AA9515D902F0D73B9C1CC169206AE86FAD"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/65F3D6E29669768B39201C98F09AD8ED278D8AA5.png" filename="65F3D6E29669768B39201C98F09AD8ED278D8AA5.png" title="Левая радужка" type="image/png" size="22418" sig="65F3D6E29669768B39201C98F09AD8ED278D8AA5"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/523FE4370868BA88A0F2BA9F7EAFCC07B9312816.png" filename="523FE4370868BA88A0F2BA9F7EAFCC07B9312816.png" title="Левый зрачок" type="image/png" size="19228" sig="523FE4370868BA88A0F2BA9F7EAFCC07B9312816"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/F6735EF5DABC7585631F4FC9006AF7A9755D97EF.png" filename="F6735EF5DABC7585631F4FC9006AF7A9755D97EF.png" title="Левые ресницы" type="image/png" size="21477" sig="F6735EF5DABC7585631F4FC9006AF7A9755D97EF"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/3C3D66F4DA71E6BA51AD2306BE856FE76E23464B.png" filename="3C3D66F4DA71E6BA51AD2306BE856FE76E23464B.png" title="Правый глаз — основа" type="image/png" size="17362" sig="3C3D66F4DA71E6BA51AD2306BE856FE76E23464B"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/F8F5EE34BCF0E9E525E5C87D3390C7BB439FCD73.png" filename="F8F5EE34BCF0E9E525E5C87D3390C7BB439FCD73.png" title="Правая радужка" type="image/png" size="21970" sig="F8F5EE34BCF0E9E525E5C87D3390C7BB439FCD73"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/14CC0717E87F4E9614AE213BAEEB68CE92BE4B3D.png" filename="14CC0717E87F4E9614AE213BAEEB68CE92BE4B3D.png" title="Правый зрачок" type="image/png" size="17863" sig="14CC0717E87F4E9614AE213BAEEB68CE92BE4B3D"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/0A458800EE59B3FE73BA394E89F6A853425A454D.png" filename="0A458800EE59B3FE73BA394E89F6A853425A454D.png" title="Правые ресницы" type="image/png" size="20281" sig="0A458800EE59B3FE73BA394E89F6A853425A454D"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/072CC751EAC2AA0CE1A691277EA6A361B3403E12.png" filename="072CC751EAC2AA0CE1A691277EA6A361B3403E12.png" title="Основа волос" type="image/png" size="138309" sig="072CC751EAC2AA0CE1A691277EA6A361B3403E12"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/0C357133B1EB42B8B0B3F6AAF6B9EF7AF9A6FF7C.png" filename="0C357133B1EB42B8B0B3F6AAF6B9EF7AF9A6FF7C.png" title="Чёлка" type="image/png" size="83384" sig="0C357133B1EB42B8B0B3F6AAF6B9EF7AF9A6FF7C"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/C49DE2D012C44F304FB8778B559E00C6D972B890.png" filename="C49DE2D012C44F304FB8778B559E00C6D972B890.png" title="Левая бровь" type="image/png" size="17339" sig="C49DE2D012C44F304FB8778B559E00C6D972B890"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/C23E6D8240C710A8CD17BD56AFD2DAC2F4D611F0.png" filename="C23E6D8240C710A8CD17BD56AFD2DAC2F4D611F0.png" title="Правая бровь" type="image/png" size="16945" sig="C23E6D8240C710A8CD17BD56AFD2DAC2F4D611F0"/>
+  <media uri="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/AAB9A0EFE8BD07D08E59F419EC70A9487499CDAD.png" filename="AAB9A0EFE8BD07D08E59F419EC70A9487499CDAD.png" title="Хохолок" type="image/png" size="36432" sig="AAB9A0EFE8BD07D08E59F419EC70A9487499CDAD"/>
+  <shape id="100" label="Задние волосы" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/6F6E87C6BA0AD207E0FA88E407123FC6B7936EB4.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-20.037548,-582.997239"/>
+    </transform>
+    <effect id="com.alightcreative.effects.parenthelper" locallyApplied="true">
+      <property name="scaleMode" type="int" value="0"/>
+      <property name="rotateMode" type="int" value="1"/>
+      <property name="scaleWeight" type="float" value="1.000000"/>
+      <property name="rotateWeight" type="float" value="1.000000"/>
+      <property name="autoRotate" type="int" value="0"/>
+      <property name="radiusAdjust" type="float" value="0.000000"/>
+    </effect>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="101" label="Задняя рука · Кожа" parent="111" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/9F223AC12DD43B10E0A176DBC91362590EB0007F.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="137.098253,175.975139"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="102" label="Задняя рука · Рукава" parent="101" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/DCAD923DC18A2532D185CF12A2A2C114510E82F2.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="137.098253,175.975139"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="103" label="Задняя кисть · Кожа" parent="101" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/EDBB1AD507AD1C6F5CC55613B34A48EAAC0A93FF.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="239.667194,472.722382"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="104" label="Задняя кисть · Перчатка" parent="103" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/17B4AC5A2F97352E81E57CFAE3C11B6BB174599D.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="239.667194,472.722382"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="105" label="Задняя кисть · Рукава" parent="103" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/68A235B4857395F457289D9E1E6CA4FAFEF47CBA.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="239.667194,472.722382"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="106" label="Задняя нога · Кожа" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/2512EFECD6F3D70A4FCD67C34BE979E39D9B4757.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="464.809992,604.087217,0.000000"/>
+      <pivot value="150.380015,711.825567"/>
+      <scale value="0.500000,0.500000"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="107" label="Задняя нога · Штаны" parent="106" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/31E6D26ADCCE698FD61947BBB308C578BB0DD381.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="150.380015,711.825567"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="108" label="Задняя нога · Штаны 2" parent="106" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/61AE549A473451D9BF59B5C70A2D514E5D56A664.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="150.380015,711.825567"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="109" label="Задняя стопа · Кожа" parent="106" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/681B0E05A6D7D267C94A2C9BE5376E4953DEF3B5.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="183.332894,1149.965103"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="110" label="Задняя стопа · Штаны" parent="109" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/6D212715E529315766BDB9F3016D28DCAE7463E1.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="183.332894,1149.965103"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="111" label="Торс · Кожа" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/C0DC4F29E31B8CFD276FA504903DCEBD8D9E1B4C.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="532.014804,594.346817,0.000000"/>
+      <pivot value="15.970393,731.306366"/>
+      <scale value="0.500000,0.500000"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="112" label="Торс · Штаны" parent="111" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/50DD234F48C659F4877B7B3AF22EEC9040077EC7.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="15.970393,731.306366"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="113" label="Торс · Рубашка" parent="111" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/09DF8A449CFB0A39D084AA6B66600B189E3E036A.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="15.970393,731.306366"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="114" label="Передняя нога · Кожа" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/0A0937B5D5BBCB51A4B00C471006CFC03953251D.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="599.219615,584.606417,0.000000"/>
+      <pivot value="-118.439230,750.787165"/>
+      <scale value="0.500000,0.500000"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="115" label="Передняя нога · Штаны" parent="114" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/976090E57E060D7AD066F005431012E43996FE17.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-118.439230,750.787165"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="116" label="Передняя нога · Штаны 2" parent="114" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/93BBAC66C16658414E02A1F66C9731490C172FBB.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-118.439230,750.787165"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="117" label="Передняя стопа · Кожа" parent="114" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/1E07B5A26605838B60FAD001688E94F6A6C2B6C7.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-130.053928,1178.183221"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="118" label="Передняя стопа · Штаны" parent="117" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/117DD8458A91B161A1120490159A429D362BD1F2.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-130.053928,1178.183221"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="119" label="Пояс · Рубашка" parent="111" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/1F5187EC30D8FCC5D111A7769656A5E3B27C3118.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="29.573637,360.977682"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="120" label="Передняя рука · Кожа" parent="111" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/7871E7B9D46B9E31AEB5D9E717023AD379EF0B5D.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-171.058714,167.548144"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="121" label="Передняя рука · Рукава" parent="120" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/29F3C2B99802CFA7DB96059A91B10213FC0868E4.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-171.058714,167.548144"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="122" label="Передняя кисть · Кожа" parent="120" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/DB4A78AB045A453BFDA33D01AEC1FE5660885E3A.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-271.533849,471.916436"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="123" label="Передняя кисть · Перчатка" parent="122" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/9475F44BA290891F5035ADAF308F99F96444833F.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-271.533849,471.916436"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="124" label="Передняя кисть · Рукава" parent="122" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/A3E4FCAA50AC4C8C10CBF213C52BB96F58726DF3.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-271.533849,471.916436"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="125" label="Кожа головы" parent="111" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/79523A002E4C92CBD1CA8225406C57C330BBA4A3.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <effect id="com.alightcreative.effects.parenthelper" locallyApplied="true">
+      <property name="scaleMode" type="int" value="0"/>
+      <property name="rotateMode" type="int" value="1"/>
+      <property name="scaleWeight" type="float" value="1.000000"/>
+      <property name="rotateWeight" type="float" value="1.000000"/>
+      <property name="autoRotate" type="int" value="0"/>
+      <property name="radiusAdjust" type="float" value="0.000000"/>
+    </effect>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="126" label="Рот" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/D7A558110A77B8C6E5E42490A0EA1EF50976732A.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="127" label="Левый глаз — основа" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/4D4001AA9515D902F0D73B9C1CC169206AE86FAD.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="128" label="Левая радужка" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/65F3D6E29669768B39201C98F09AD8ED278D8AA5.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="129" label="Левый зрачок" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/523FE4370868BA88A0F2BA9F7EAFCC07B9312816.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="130" label="Левые ресницы" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/F6735EF5DABC7585631F4FC9006AF7A9755D97EF.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="131" label="Правый глаз — основа" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/3C3D66F4DA71E6BA51AD2306BE856FE76E23464B.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="132" label="Правая радужка" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/F8F5EE34BCF0E9E525E5C87D3390C7BB439FCD73.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="133" label="Правый зрачок" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/14CC0717E87F4E9614AE213BAEEB68CE92BE4B3D.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="134" label="Правые ресницы" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/0A458800EE59B3FE73BA394E89F6A853425A454D.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="135" label="Основа волос" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/072CC751EAC2AA0CE1A691277EA6A361B3403E12.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-20.037548,-961.993153"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="136" label="Чёлка" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/0C357133B1EB42B8B0B3F6AAF6B9EF7AF9A6FF7C.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="74.425179,-1037.792336"/>
+    </transform>
+    <effect id="com.alightcreative.effects.parenthelper" locallyApplied="true">
+      <property name="scaleMode" type="int" value="0"/>
+      <property name="rotateMode" type="int" value="1"/>
+      <property name="scaleWeight" type="float" value="1.000000"/>
+      <property name="rotateWeight" type="float" value="1.000000"/>
+      <property name="autoRotate" type="int" value="0"/>
+      <property name="radiusAdjust" type="float" value="0.000000"/>
+    </effect>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="137" label="Левая бровь" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/C49DE2D012C44F304FB8778B559E00C6D972B890.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="138" label="Правая бровь" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/C23E6D8240C710A8CD17BD56AFD2DAC2F4D611F0.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-7.399706,46.401239"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+  <shape id="139" label="Хохолок" parent="125" startTime="0" endTime="5000" fillType="media" fillImage="file:///storage/emulated/0/Download/ChibiChu/character_AM_261221_004211/AAB9A0EFE8BD07D08E59F419EC70A9487499CDAD.png" mediaFillMode="fill" s=".rect">
+    <transform>
+      <location value="0.000000,0.000000,0.000000"/>
+      <pivot value="-20.037548,-961.993153"/>
+    </transform>
+    <property name="size" type="vec2" value="1080.000000,1920.000000"/>
+  </shape>
+</scene>
